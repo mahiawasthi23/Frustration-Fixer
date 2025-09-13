@@ -1,0 +1,7 @@
+{
+  "name": "Frustration Fixer",
+  "description": "An application that takes a user's frustrated, angry, or stressed text and converts it into something absurd, funny, and completely harmless to help them laugh and release negative energy.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
